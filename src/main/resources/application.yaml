@@ -1,0 +1,13 @@
+spring:
+  profiles:
+    active: dev
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+
+logging:
+  level:
+    com.example.stock.mapper: DEBUG
+    org.mybatis: DEBUG

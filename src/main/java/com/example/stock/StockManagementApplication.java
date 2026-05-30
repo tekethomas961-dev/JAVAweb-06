@@ -1,0 +1,14 @@
+package com.example.stock;
+
+import org.mybatis.spring.annotation.MapperScan;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@MapperScan("com.example.stock.mapper")
+@SpringBootApplication
+public class StockManagementApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(StockManagementApplication.class, args);
+    }
+}
